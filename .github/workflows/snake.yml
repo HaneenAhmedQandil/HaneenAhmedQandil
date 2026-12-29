@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/snake.yml']
+    paths: ['.github/workflows/snake.yml', 'snake.py']
 
 permissions:
   contents: write
@@ -17,13 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # Pinned to the exact commit of v3.5.0.
-      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+      - uses: actions/checkout@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#155dfc&color_dots=#eef2ff,#c6d2ff,#7c86ff,#4f39f6,#312c85
-            dist/snake-dark.svg?color_snake=#51a2ff&color_dots=#161b22,#312c85,#4f39f6,#7c86ff,#c6d2ff
+          persist-credentials: false
+
+      - run: python3 snake.py "$GITHUB_REPOSITORY_OWNER" dist
 
       - name: Save the pictures on the output branch
         working-directory: dist

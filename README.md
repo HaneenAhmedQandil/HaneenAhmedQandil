@@ -28,7 +28,7 @@ You can click the Preview link to take a look at your changes.
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
-<picture> <img align="right" src="https://media.giphy.com/media/ZFkfEcgBREFZC/giphy.gif" width = 250px></picture>
+<img align="right" src="coding-everywhere.svg" alt="Haneen waving hello and coding in space, at the beach, by the pyramids, under the sea and in the snow" width="250" />
 
 
 - 🌐 See my projects and CV on my website: **[haneenqandil.com](https://haneenqandil.com)**

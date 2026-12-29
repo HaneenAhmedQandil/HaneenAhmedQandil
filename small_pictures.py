@@ -25,8 +25,8 @@ peek = f'''{OPEN} viewBox="0 0 120 120" width="120" height="120" role="img" aria
 @keyframes peek{{0%,100%{{transform:translateY(2px)}}45%,60%{{transform:translateY(-3px)}}}}@keyframes blink{{0%,92%,100%{{transform:scaleY(1)}}96%{{transform:scaleY(.1)}}}}@keyframes tap{{to{{transform:translateY(-3px)}}}}{CALM}</style>
 <g class="me"><path d="M60 6C33 6 22 26 22 50C22 72 28 84 24 104H96C92 84 98 72 98 50C98 26 87 6 60 6Z" fill="#7c86ff"/>
 <ellipse cx="60" cy="50" rx="26.500" ry="30" fill="#4f39f6"/><ellipse cx="60" cy="53" rx="26" ry="28.500" fill="#f5cba7"/>
-<g fill="#312c85"><ellipse class="eye" cx="49" cy="51" rx="4.500" ry="6"/><ellipse class="eye" cx="71" cy="51" rx="4.500" ry="6"/></g>
-<path d="M42 39q6-4 12-1M66 38q6-3 12 1" stroke="#6b4a3a" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#ff9d9d" opacity=".65"><circle cx="41" cy="62" r="5"/><circle cx="79" cy="62" r="5"/></g>
+<g class="eye"><ellipse cx="49" cy="51.500" rx="4.300" ry="5.400" fill="#9a6232"/><circle cx="50.400" cy="49.400" r="1.500" fill="#fff"/></g><g class="eye"><ellipse cx="71" cy="51.500" rx="4.300" ry="5.400" fill="#9a6232"/><circle cx="72.400" cy="49.400" r="1.500" fill="#fff"/></g>
+<path d="M42 39q6-4 12-1M66 38q6-3 12 1" stroke="#8a6248" stroke-width="2.600" fill="none" stroke-linecap="round"/><g fill="#ff9d9d" opacity=".65"><circle cx="41" cy="62" r="5"/><circle cx="79" cy="62" r="5"/></g>
 <path d="M51 64Q60 73 69 64" fill="none" stroke="#a1493f" stroke-width="3.500" stroke-linecap="round"/></g>
 <rect x="20" y="74" width="80" height="38" rx="7" fill="url(#lid)" stroke="#a3b3ff" stroke-width="3"/><defs><linearGradient id="lid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f39f6"/><stop offset="1" stop-color="#155dfc"/></linearGradient></defs>
 <path transform="translate(60 93) scale(.95) translate(-203 -211)" d="M184 200V222M184 211H196M196 200V222M222 211A9 11 0 1 1 204 211A9 11 0 1 1 222 211M216 217L223 224" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>

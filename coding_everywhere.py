@@ -9,7 +9,6 @@ SLOT, FADE = 5, 0.6  # seconds in each place, and for the change between two pla
 HOOD = 'M200 60C171 60 158 82 158 108C158 130 166 146 176 156H224C234 146 242 130 242 108C242 82 229 60 200 60Z'
 SCARF, SHADE = '#7c86ff', '#615fff'
 STYLE = sys.argv[2] if len(sys.argv) > 2 else 'B'
-FRAME, LENS = {'coral': ('#ff6467', '#9f2d4a'), 'white': ('#ffffff', '#155dfc'), 'gold': ('#f0b100', '#7b4a24')}[sys.argv[3] if len(sys.argv) > 3 else 'white']
 # A: wrapped neatly around the neck. B: one end falls over the shoulder. C: one smooth piece.
 HIJAB = {
     'A': f'<path d="{HOOD}" fill="{SCARF}"/>',
@@ -25,14 +24,16 @@ CHIN = {
 }
 
 
-def head(glasses=False, muffs=False):
+def eye(x):
+    """A soft light brown eye that can blink."""
+    return f'<g class="eye"><ellipse cx="{x}" cy="109.500" rx="4" ry="5" fill="#9a6232"/><circle cx="{x + 1.300}" cy="107.600" r="1.400" fill="#fff"/></g>'
+
+
+def head(muffs=False):
     eyes = (
-        f'<path d="M174 105h52" stroke="{FRAME}" stroke-width="4" stroke-linecap="round"/><g fill="{LENS}" stroke="{FRAME}" stroke-width="3"><rect x="177" y="101" width="20" height="16" rx="7"/><rect x="203" y="101" width="20" height="16" rx="7"/></g>'
-        '<path d="M182 106.500h5M208 106.500h5" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".85"/>'
-        if glasses else
-        '<g class="workN" fill="#312c85"><ellipse class="eye" cx="188" cy="109" rx="4" ry="5.4"/><ellipse class="eye" cx="212" cy="109" rx="4" ry="5.4"/></g>'
-        '<path class="sayN" d="M182 111q6-9 12 0M206 111q6-9 12 0" stroke="#312c85" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
-        '<path d="M181 98q6-4 12-1M207 97q6-3 12 1" stroke="#6b4a3a" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+        f'<g class="workN">{eye(188)}{eye(212)}</g>'
+        '<path class="sayN" d="M182 111q6-9 12 0M206 111q6-9 12 0" stroke="#7a4b28" stroke-width="3.2" fill="none" stroke-linecap="round"/>'
+        '<path d="M181 98q6-4 12-1M207 97q6-3 12 1" stroke="#8a6248" stroke-width="2.3" fill="none" stroke-linecap="round"/>'
     )
     ears = (
         '<path d="M160 104C160 48 240 48 240 104" fill="none" stroke="#fff" stroke-width="6"/>'
@@ -131,7 +132,7 @@ beach = f'''{sky('day')}
 <g><path d="M300 246h30l-5 34h-20Z" fill="#ff9d6c"/><ellipse cx="315" cy="246" rx="15" ry="4" fill="#ffd6a5"/><path d="M318 246l9-26l10-3" fill="none" stroke="#615fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g fill="#ff8a80"><path d="M358 272l5 2.500l1 5.500l-4 4h-5l-4-4l1-5.500Z"/></g>
 {symbol(CODE, 306, 118, '#fff', 1)}
-{girl('#ffffff', '#c6d2ff', '#4f39f6', '#372aac', '#ffffff', '#f5cba7', glasses=True)}'''
+{girl('#ffffff', '#c6d2ff', '#4f39f6', '#372aac', '#ffffff', '#f5cba7')}'''
 
 pyramids = f'''{sky('sunset')}
 <circle cx="120" cy="150" r="46" fill="#fff085" opacity=".45" class="glow"/><circle cx="120" cy="150" r="34" fill="#ffe08a"/>

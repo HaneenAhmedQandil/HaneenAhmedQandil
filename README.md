@@ -6,7 +6,7 @@ You can click the Preview link to take a look at your changes.
 --->
 <h1 align="center">Hi, I'm Haneen Ahmed Qandil <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=AI+and+Data+Science+Enthusiast;AI+Student+at+BUE;Passionate+about+AI+Data+Science;and+Problem+Solving;Competitive+Programmer;Always+learning+new+things"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=AI%2FML+Engineer;AI+Teaching+Assistant+at+BUE;LLM+agents%2C+search+and+Arabic+NLP;Competitive+Programmer;Always+learning+new+things" alt="AI/ML Engineer and AI Teaching Assistant at BUE"></a>
 </p>
 
 <!--horizontal divider(gradiant)-->
@@ -16,8 +16,10 @@ You can click the Preview link to take a look at your changes.
 
 <!--- snake -->
 <div align="center">
-  <img  src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/grid-snake.svg"
-       alt="snake" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaneenAhmedQandil/HaneenAhmedQandil/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/HaneenAhmedQandil/HaneenAhmedQandil/output/snake.svg" alt="A snake eating my GitHub contributions" />
+  </picture>
 </div>
 
 
@@ -28,6 +30,8 @@ You can click the Preview link to take a look at your changes.
 
 <picture> <img align="right" src="https://media.giphy.com/media/ZFkfEcgBREFZC/giphy.gif" width = 250px></picture>
 
+
+- 🌐 See my projects and CV on my website: **[haneenqandil.com](https://haneenqandil.com)**
 
 - 🌱 I’m currently learning *advanced machine learning techniques and exploring new AI technologies.*
 
@@ -51,8 +55,33 @@ You can click the Preview link to take a look at your changes.
 </div>
 <!--tech stack icons-->
 <p align="center">
-  <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,angular,react,github,html,css,vscode,unity&perline=14" />  </a>
+  <img src="https://img.shields.io/badge/Python-4f39f6?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="26" />
+  <img src="https://img.shields.io/badge/PyTorch-4f39f6?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="26" />
+  <img src="https://img.shields.io/badge/TensorFlow-4f39f6?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" height="26" />
+  <img src="https://img.shields.io/badge/Scikit--learn-4f39f6?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-learn" height="26" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-4f39f6?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" height="26" />
+  <img src="https://img.shields.io/badge/LangChain-4f39f6?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="26" />
+  <img src="https://img.shields.io/badge/LangGraph-4f39f6?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" height="26" />
+  <img src="https://img.shields.io/badge/FAISS-4f39f6?style=flat-square" alt="FAISS" height="26" />
+  <img src="https://img.shields.io/badge/Azure%20OpenAI-4f39f6?style=flat-square" alt="Azure OpenAI" height="26" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-155dfc?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="26" />
+  <img src="https://img.shields.io/badge/Docker-155dfc?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" height="26" />
+  <img src="https://img.shields.io/badge/Node.js-155dfc?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="26" />
+  <img src="https://img.shields.io/badge/MongoDB-155dfc?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" height="26" />
+  <img src="https://img.shields.io/badge/Redis-155dfc?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" height="26" />
+  <img src="https://img.shields.io/badge/React-155dfc?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="26" />
+  <img src="https://img.shields.io/badge/Angular-155dfc?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular" height="26" />
+  <img src="https://img.shields.io/badge/JavaScript-155dfc?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" height="26" />
+  <img src="https://img.shields.io/badge/C%2B%2B-155dfc?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" height="26" />
+  <img src="https://img.shields.io/badge/Java-155dfc?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="26" />
+  <img src="https://img.shields.io/badge/HTML-155dfc?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" height="26" />
+  <img src="https://img.shields.io/badge/CSS-155dfc?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS" height="26" />
+  <img src="https://img.shields.io/badge/Unity-155dfc?style=flat-square&amp;logo=unity&amp;logoColor=white" alt="Unity" height="26" />
+  <img src="https://img.shields.io/badge/Git-155dfc?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="26" />
+  <img src="https://img.shields.io/badge/GitHub-155dfc?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" height="26" />
+  <img src="https://img.shields.io/badge/VS%20Code-155dfc?style=flat-square" alt="VS Code" height="26" />
 </p>
 
 
@@ -81,7 +110,7 @@ You can click the Preview link to take a look at your changes.
 <!--profile visit count-->
 <div align="center">
   
-[![](https://visitcount.itsvg.in/api?id=[YourGitHubUsername]&icon=3&color=6)](https://visitcount.itsvg.in)
+<img src="https://komarev.com/ghpvc/?username=HaneenAhmedQandil&amp;color=4f39f6&amp;style=flat-square&amp;label=Profile+views" alt="Profile views" />
   
 </div>
 

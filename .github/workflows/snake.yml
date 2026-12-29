@@ -1,0 +1,38 @@
+name: Contribution snake
+
+# Draws the snake from my GitHub contributions once a day and saves it on the "output" branch.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Pinned to the exact commit of v3.5.0.
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#155dfc&color_dots=#eef2ff,#c6d2ff,#7c86ff,#4f39f6,#312c85
+            dist/snake-dark.svg?color_snake=#51a2ff&color_dots=#161b22,#312c85,#4f39f6,#7c86ff,#c6d2ff
+
+      - name: Save the pictures on the output branch
+        working-directory: dist
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add snake.svg snake-dark.svg
+          git commit -q -m 'Update the contribution snake'
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

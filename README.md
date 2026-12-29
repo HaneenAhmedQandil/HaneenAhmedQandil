@@ -4,13 +4,13 @@
 HaneenAhmedQandil/HaneenAhmedQandil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-<h1 align="center">Hi, I'm Haneen Ahmed Qandil <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Haneen Ahmed Qandil <img src="hand.svg" alt="Waving hand" width="42" /></h1>
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=AI%2FML+Engineer;AI+Teaching+Assistant+at+BUE;LLM+agents%2C+search+and+Arabic+NLP;Competitive+Programmer;Always+learning+new+things" alt="AI/ML Engineer and AI Teaching Assistant at BUE"></a>
 </p>
 
 <!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="line.svg" alt="" width="100%" />
 
 
 
@@ -24,9 +24,9 @@ You can click the Preview link to take a look at your changes.
 
 
 <!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="line.svg" alt="" width="100%" />
 
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+## <img src="peek.svg" alt="" width="50" /> About me
 
 <img align="right" src="coding-everywhere.svg" alt="Haneen waving hello and coding in space, at the beach, by the pyramids, under the sea and in the snow" width="250" />
 
@@ -116,4 +116,4 @@ You can click the Preview link to take a look at your changes.
 
 
 <!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="line.svg" alt="" width="100%" />

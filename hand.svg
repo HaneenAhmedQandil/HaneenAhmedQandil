@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Waving hand">
+<style>.hand{animation:wave 2.4s ease-in-out infinite;transform-origin:62px 104px}.lines{animation:show 2.4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%,50%{transform:rotate(14deg)}20%,40%{transform:rotate(-10deg)}}
+@keyframes show{0%,60%,100%{opacity:0}10%,50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="lines" fill="none" stroke="#7c86ff" stroke-width="5" stroke-linecap="round"><path d="M10 40Q8 26 17 15M104 24Q114 34 113 48"/></g>
+<g class="hand" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="#d99f74"><path d="M43 60L34 33M53 56L49 24M64 56L66 24M74 60L81 34M42 78L25 64" stroke-width="17"/></g><path d="M37 62Q37 54 58 54T80 60Q82 98 60 98T37 78Z" fill="#f5cba7" stroke="#d99f74" stroke-width="5"/>
+<path d="M43 60L34 33M53 56L49 24M64 56L66 24M74 60L81 34M42 78L25 64" fill="none" stroke="#f5cba7" stroke-width="12"/><path d="M42 62H76V84H42Z" fill="#f5cba7"/>
+<path d="M50 74Q60 82 72 74" fill="none" stroke="#d99f74" stroke-width="3.500"/>
+<rect x="38" y="92" width="44" height="22" rx="8" fill="#4f39f6"/><path d="M42 98H78" stroke="#a3b3ff" stroke-width="4"/></g></svg>

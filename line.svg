@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" role="img" aria-label="">
+<defs><linearGradient id="bar"><stop offset="0" stop-color="#4f39f6" stop-opacity="0"/><stop offset=".12" stop-color="#4f39f6"/><stop offset=".5" stop-color="#7c86ff"/><stop offset=".88" stop-color="#155dfc"/><stop offset="1" stop-color="#155dfc" stop-opacity="0"/></linearGradient>
+<linearGradient id="tail"><stop offset="0" stop-color="#8ec5ff" stop-opacity="0"/><stop offset="1" stop-color="#8ec5ff"/></linearGradient></defs>
+<style>.light{animation:go 6s ease-in-out infinite alternate}.a{animation:face 12s step-end infinite}.b{animation:face 12s step-end -6s infinite}
+@keyframes go{from{transform:translateX(150px)}to{transform:translateX(1050px)}}@keyframes face{0%{opacity:1}50%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect y="4" width="1200" height="4" rx="2" fill="url(#bar)"/>
+<g class="light"><rect class="a" x="-150" y="3.500" width="150" height="5" rx="2.500" fill="url(#tail)"/><rect class="b" x="-150" y="3.500" width="150" height="5" rx="2.500" fill="url(#tail)" transform="scale(-1 1)"/><circle cy="6" r="5" fill="#8ec5ff"/></g></svg>

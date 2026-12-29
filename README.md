@@ -87,8 +87,8 @@ You can click the Preview link to take a look at your changes.
 
 ## My Competitive Programming Profiles
 <p align="center">
-  <a href="https://codeforces.com/profile/haneen220456"><img src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/50/000000/external-codeforces-programming-competitions-and-contests-programming-community-logo-shadow-tal-revivo.png" alt="CodeForces"/></a>
-	<a href="https://vjudge.net/user/haneen220456"><img src="https://vjudge.net/static/bundle/11b24ab2156955d8f3fa.ico" alt="VJ"/></a>
+  <a href="https://codeforces.com/profile/haneen220456"><img src="icons/codeforces.svg" alt="Codeforces" height="50" width="50" /></a>
+	<a href="https://vjudge.net/user/haneen220456"><img src="icons/vjudge.svg" alt="VJudge" height="50" width="50" /></a>
 	
 </p>
 
@@ -102,8 +102,8 @@ You can click the Preview link to take a look at your changes.
 
 <!--icons and links-->
 <p align="center">
-<a href="https://www.linkedin.com/in/haneen-ahmed-qandil-97a415232/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
-<a href="https://discordapp.com/users/900101979446063174" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
+<a href="https://www.linkedin.com/in/haneen-ahmed-qandil-97a415232/" target="blank"><img align="center" src="icons/linkedin.svg" alt="LinkedIn" height="50" width="50" /></a>
+<a href="https://discordapp.com/users/900101979446063174" target="blank"><img align="center" src="icons/discord.svg" alt="Discord" height="50" width="50" /></a>
 </p>
 
 
